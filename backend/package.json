@@ -2,14 +2,14 @@
   "name": "solarshare-backend",
   "version": "1.0.0",
   "description": "SolarShare — Community Solar Marketplace — Backend API",
-  "main": "dist/app.js",
+  "main": "dist/src/app.js",
   "engines": {
     "node": ">=22.13.0"
   },
   "scripts": {
     "dev": "ts-node src/app.ts",
     "build": "tsc",
-    "start": "node dist/app.js",
+    "start": "node dist/src/app.js",
     "test": "jest --forceExit --detectOpenHandles",
     "test:watch": "jest --watch",
     "lint": "tsc --noEmit"
